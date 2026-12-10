@@ -1,9 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://sonheesong.github.io/Ruri/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://sonheesong.github.io/Ruri/og-image.jpg</image:loc>
+      <image:title>루리컴퍼니 푸드트럭 홍콩와플 트럭 현장</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sonheesong.github.io/Ruri/assets/waffle.jpg</image:loc>
+      <image:title>루리컴퍼니 홍콩와플·아이스크림 푸드트럭 행사장 세팅</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sonheesong.github.io/Ruri/assets/coffee.jpg</image:loc>
+      <image:title>태리빈 커피차 현장 세팅</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sonheesong.github.io/Ruri/assets/sushi.jpg</image:loc>
+      <image:title>스시뷰라 초밥 푸드트럭</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sonheesong.github.io/Ruri/guide.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
   </url>
 </urlset>
